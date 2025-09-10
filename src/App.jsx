@@ -8,22 +8,25 @@ import Form from "./Form";
 import FormHook from "./FormHook";
 import Home from "./Home";
 import List from "./List";
+import Todo from "./Todo";
+import { Route, Routes } from "react-router-dom";
+import Nav from "./Nav";
+import Auth from "./Auth";
 function App() {
   // here write logic
-  const [flag, setFlag] = useState(true);
-  let mydiv = <h1>iti</h1>;
-  return (
-    // write ui html css
-    // <div>
-    //   {mydiv}
-    //   <h1>Day 1</h1>
-    // </div>
-    <div>
-      <button onClick={() => setFlag(false)}> die</button>
-      {/* <List /> */}
-      {flag && <Effect />}
-    </div>
 
+  return (
+    <>
+      <Nav />
+      <Routes>
+        <Route path="home" Component={Home} />
+        <Route path="form" Component={FormHook} />
+        <Route Component={Auth}>
+          <Route path="movie" Component={List} />
+
+        </Route>
+      </Routes>
+    </>
   )
 }
 

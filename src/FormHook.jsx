@@ -2,6 +2,7 @@ import React from 'react'
 import { useForm } from 'react-hook-form'
 import * as yup from "yup"
 import { yupResolver } from "@hookform/resolvers/yup"
+import { useNavigate } from 'react-router-dom'
 const schema = yup
     .object({
         username: yup.string().min(5, "must be more than 5 char").required(),
@@ -9,13 +10,19 @@ const schema = yup
     })
     .required()
 function FormHook() {
-
+    const nav = useNavigate();
     const { register, handleSubmit, formState: { errors } } = useForm(
         { resolver: yupResolver(schema) }
     )
 
     function save(values) {
-        console.log(values)
+        console.log(values);
+        // navigate to anther compnent 
+        // programing navgtion
+        localStorage.setItem("token", "abc");
+        alert("done")
+        // nav('/movie', { state: { ...values } });
+
     }
 
     return (

@@ -4,14 +4,10 @@ import React, { useEffect, useState } from 'react'
 function Effect() {
     let [counter, setCounter] = useState(1);
     let [counter2, setCounter2] = useState(5);
-
-
-
     // every render this component this function run
     useEffect(() => {
         console.log("mouting")
         // run when component destroy unmount   clean up 
-
     })
     // this function one time after frist rednered did mount
     useEffect(() => {
