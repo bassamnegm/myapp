@@ -10,6 +10,7 @@ function Nav() {
                     <NavLink to="home" class="text-gray-300 hover:text-white">Home</NavLink>
                     <NavLink to="form" class="text-gray-300 hover:text-white">login</NavLink>
                     <NavLink to="movie" class="text-gray-300 hover:text-white">page</NavLink>
+                    <NavLink to="fav" class="text-gray-300 hover:text-white">fav</NavLink>
                 </div>
             </div>
         </nav>

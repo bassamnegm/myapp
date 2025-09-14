@@ -1,6 +1,7 @@
 //Hooks
 import { useState } from "react";
 function Counter() {
+    console.log("counter")
     // let counter=0;
     let [counter, setCounter] = useState(1000);
     const [arr, setArr] = useState([10, 20, 30])
